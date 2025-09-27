@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>REG FORM </title>
+</head>
+<body>
+     <h1>SIVARAM INFOTECH INTERN's CAMP</h1>
+    <h2>COURSE REGISTER FORM</h2>
+    <form>
+        <fieldset>
+            <legend>STUDENT INFORMATION</legend>
+            <table>
+                <tr>
+                     <td><label for="firstname">First Name</label>
+                       </td>
+                       <td><input type="text"name = "firstname" id="fn"placeholder = "eg:siva"/>
+                        </td>
+                </tr>
+                   <tr>
+                        <td><label for="secondname">Second Name</label></td>
+                       <td><input type="text"name = "firstname" id="sn"placeholder = "eg:ram"/></td>
+                       </tr>
+
+                       <tr>
+                          <td><lable for="mobilenumber">Mobile number</lable></td>
+                              <td><input type = "tel" placeholder="9876543210"></td></tr>
+<tr><td><lable for="Email">Email</lable></td>       
+<td><input type = "email"placeholder = "your valid mail"/></td></tr>
+
+<tr><td><lable for="Password">Password</lable></td>
+<td><input type = "password" ></td></tr>
+<tr><td>
+<lable for = "password">Conform password</lable></td>
+<td><input type = "password"></td></tr>
+
+<tr><td><lable for ="dob">Date Of Birth</lable></td>
+<td><input type="date"></td>
+            </table>
+<lable for ="gender">Gender</lable><br>
+
+<input type="radio" id="gender" name="gender" value="male">MALE
+<input type="radio" id="gender" name="gender" value="female">FEMALE
+<input type="radio" id="gender" name="gender" value="others">OTHERS
+
+</fieldset>
+<fieldset>
+    <legend>COURSE DETAILS</legend>
+    <table>
+     <tr><td><lable for = "course">Select Course</lable></td>
+     <td><select name ="course">
+        <option value="JAVA">JAVA</option>
+                <option value="python">python</option>
+        <option value="AWS">AWS</option>
+        <option value="data analyst">data analyst</option>
+                <option value="devops engineer">devops engineer</option>
+        <option value=".net">.NET</option></select><br></td></tr>
+        <tr><td><lable>COMMENTS HERE </lable></td>
+        <td><textarea rows="3" cols="30">
+            
+</textarea></td></tr>
+</table>
+<button type="submit">SUBMIT</button>
+</fieldset>
+    </form>
+</body>
+</html>
